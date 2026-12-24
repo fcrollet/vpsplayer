@@ -1,6 +1,6 @@
 #!/bin/bash
 
-export QMAKE=~/devel/Qt/6.10.1/gcc_64/bin/qmake6
+export QMAKE=~/devel/Qt/6.12.1/gcc_64/bin/qmake6
 
 MAKE_OPTS="-j2"
 
